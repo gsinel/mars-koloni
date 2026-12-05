@@ -1,0 +1,84 @@
+{
+  "bundles": [
+    {
+      "id": "901696fc4fd20419",
+      "name": "starterunitonemylanguage_0",
+      "category": "My Language",
+      "platform": "Windows/Default",
+      "sizeBytes": 17952301,
+      "source": "local"
+    },
+    {
+      "id": "19526f05ebf0b1df",
+      "name": "starterunitthreemylanguage_0",
+      "category": "My Language",
+      "platform": "Windows/Default",
+      "sizeBytes": 20363143,
+      "source": "local"
+    },
+    {
+      "id": "9ed6b3f1efafe111",
+      "name": "starterunitonemyskills_0",
+      "category": "My Skills",
+      "platform": "Windows/Default",
+      "sizeBytes": 20296497,
+      "source": "local"
+    },
+    {
+      "id": "083ccf851e2377d1",
+      "name": "starterunitthreemyskills_0",
+      "category": "My Skills",
+      "platform": "Windows/Default",
+      "sizeBytes": 14517865,
+      "source": "local"
+    },
+    {
+      "id": "0416c2b7a92375c0",
+      "name": "starterunitoneassessment_0",
+      "category": "My Words",
+      "platform": "Windows/Default",
+      "sizeBytes": 13748329,
+      "source": "local"
+    },
+    {
+      "id": "f6131405bc07cbc9",
+      "name": "starterunitonemytimetopractice_0",
+      "category": "My Words",
+      "platform": "Windows/Default",
+      "sizeBytes": 10262625,
+      "source": "local"
+    },
+    {
+      "id": "b47f999c882ec10e",
+      "name": "starterunitonemywords_0",
+      "category": "My Words",
+      "platform": "Windows/Default",
+      "sizeBytes": 19305309,
+      "source": "local"
+    },
+    {
+      "id": "8d5063a9752cf1de",
+      "name": "starterunitthreeassessment_0",
+      "category": "My Words",
+      "platform": "Windows/Default",
+      "sizeBytes": 14384092,
+      "source": "local"
+    },
+    {
+      "id": "99e88225d67f08cd",
+      "name": "starterunitthreemytimetopractice_0",
+      "category": "My Words",
+      "platform": "Windows/Default",
+      "sizeBytes": 10328578,
+      "source": "local"
+    },
+    {
+      "id": "86d681d9135e7962",
+      "name": "starterunitthreemywords_0",
+      "category": "My Words",
+      "platform": "Windows/Default",
+      "sizeBytes": 13867424,
+      "source": "local"
+    }
+  ]
+}
